@@ -12,7 +12,7 @@ const TemplateMain = ({ children }) => {
 	          <div className="flex justify-center">
               <div className="border p-2"> 
                 <HomeIcon />
-              </div>
+              </div>npm run dev
               <div className="border py-2 px-10 hidden sm:block">Menu 1</div>
             </div>
             <div className="flex justify-center">

@@ -10,4 +10,4 @@ function signIn() {
   )
 }
 
-export default signIn
+export default signIn;

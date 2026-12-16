@@ -1,7 +1,7 @@
-import React from 'react'
-import LabeledInput from '../Elements/LabeledInput'
-import CheckBox from '../Elements/CheckBox'
-import Button from '../Elements/Button'
+import React from 'react';
+import LabeledInput from '../Elements/LabeledInput';
+import CheckBox from '../Elements/CheckBox';
+import Button from '../Elements/Button';
 
 function FormSignIn() {
   return (
@@ -81,6 +81,9 @@ function FormSignIn() {
         {/* link start */}
         <div className="flex justify-center">
           <a className="text-primary text-sm font-bold">Create an account</a>
+          <Link to="/register" className="text-primary text-sm font-bold ms-2">
+            Create an account
+          </Link>
         </div>
         {/* link end */}
     </>

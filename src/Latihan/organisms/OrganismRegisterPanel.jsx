@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import AtomCard from "../atoms/AtomCard";
 import AtomButton from "../atoms/AtomButton";
 import MoleculeFormField from "../molecules/MoleculeFormField";
@@ -23,7 +24,11 @@ const OrganismRegisterPanel = () => {
         <br />
         <MoleculeFormField id="password" label="Password" type="password" />
         <br />
-        <MoleculeFormField id="confirmPassword" label="Confirm Password" type="password" />
+        <MoleculeFormField
+          id="confirmPassword"
+          label="Confirm Password"
+          type="password"
+        />
         <br />
         <AtomButton type="submit" variant="primary">
           Register

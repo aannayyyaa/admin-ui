@@ -2,8 +2,7 @@ import React from 'react'
 import Logo from '../Elements/Logo';
 
 function AuthLayout(props) {
-    const { children } = props;
-
+  const { children } = props;
   return (
     <>
         <main className="min-h-screen bg-special-meinBg flex justify-center items-center">
@@ -18,4 +17,4 @@ function AuthLayout(props) {
   )
 }
 
-export default AuthLayout
+export default AuthLayout;
