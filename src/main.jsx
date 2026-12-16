@@ -1,12 +1,12 @@
 import { StrictMode } from "react";
-import ReactDOM from 'react-dom/client';
-import App from './App.jsx';
+import { createRoot } from "react-dom/client";
 import "./index.css";
+import App from "./App.jsx";
+import PageLogin from "./Latihan/pages/PageLogin.jsx";
 import PageRegister from "./Latihan/pages/PageRegister.jsx";
 
-ReactDOM.createRoot(document.getElementById("root")).render(
+createRoot(document.getElementById("root")).render(
   <StrictMode>
-     <PageRegister />
-  </StrictMode>
-
+    <PageRegister />
+  </StrictMode>,
 );
