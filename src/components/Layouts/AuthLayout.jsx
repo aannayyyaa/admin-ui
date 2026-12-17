@@ -14,7 +14,7 @@ function AuthLayout(props) {
           {/* container end */}
         </main>
     </>
-  )
+  );
 }
 
 export default AuthLayout;
