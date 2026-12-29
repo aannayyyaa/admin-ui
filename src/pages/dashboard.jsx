@@ -7,7 +7,14 @@ import CardUpcomingBill from '../components/Fragments/CardUpcomingBill';
 import CardRecentTransactions from '../components/Fragments/CardRecentTransaction';
 import CardStatistics from '../components/Fragments/CardStatistic';
 import CardExpensesBreakdown from '../components/Fragments/CardExpenseBreakdown';
-import { transactions, bills, expensesBreakdowns } from "../data";
+import { 
+  transactions, 
+  bills, 
+  expensesBreakdowns,
+  balance,
+  goals,
+  expensesStatistics,
+ } from "../data";
 
 
 function DashboardPage() {
@@ -18,10 +25,10 @@ console.log(transactions);
       <MainLayout>
           <div className="grid sm:grid-cols-12  gap-6">
             <div className="sm:col-span-4">
-              <CardBalance />
+              <CardBalance data={balance} />
             </div>
             <div className="sm:col-span-4">
-              <CardGoal />
+              <CardGoal data={goals} />
             </div>
             <div className="sm:col-span-4">
               <CardUpcomingBill data={bills} />
@@ -30,7 +37,7 @@ console.log(transactions);
                <CardRecentTransactions data={transactions} />
             </div>
             <div className="sm:col-span-8">
-              <CardStatistics />
+              <CardStatistics data={expensesStatistics} />
              </div>
              <div className="sm:col-span-8">
                <CardExpensesBreakdown data={expensesBreakdowns} />
