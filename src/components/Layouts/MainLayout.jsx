@@ -47,20 +47,7 @@ function MainLayout(props) {
             </nav>
                     </div>
 		        	<nav>
-                        <div className="flex bg-special-bg3 text-white px-4 py-3 rounded-md">
-                          <div className="mx-auto sm:mx-0">
-                            <Icon.Overview />
-                            </div>
-                          <div className="ms-3 hidden sm:block">Overview</div>
-                        </div>
-                        <div className="flex hover:bg-special-bg3 hover:text-white px-4 py-3 rounded-md">
-                          <div className="mx-auto sm:mx-0"><Icon.Balance /></div>
-                          <div className="ms-3 hidden sm:block">Balances</div>
-                        </div>
-                        <div className="flex hover:bg-special-bg3 hover:text-white px-4 py-3 rounded-md">
-                          <div className="mx-auto sm:mx-0"><Icon.Transaction /></div>
-                          <div className="ms-3 hidden sm:block">Transactions</div>
-                        </div>
+                        
                     </nav>
 		        </div>
 		        <div>
@@ -89,7 +76,7 @@ function MainLayout(props) {
 			<div className="bg-special-mainBg flex-1 flex flex-col">
                 <header className="border border-b border-gray-05 px-6 py-7 flex justify-between items-center">
                     <div className="flex items-center">
-                        <div className="font-bold text-2x1 me-6">Username</div> 
+                        <div className="font-bold text-2xl me-6">Username</div> 
 	                	<div className="text-gray-03 flex">
                       <Icon.ChevronRight size={20} />
                       <span> May 19, 2023</span>

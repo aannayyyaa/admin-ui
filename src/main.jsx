@@ -6,6 +6,6 @@ import PageDashboard from "./Latihan/pages/PageDashboard.jsx";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <PageDashboard />
+    <App />
   </StrictMode>
 );
