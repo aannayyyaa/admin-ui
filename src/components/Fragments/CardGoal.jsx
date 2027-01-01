@@ -20,8 +20,8 @@ function Needle() {
 
   return (
     <g>
-      <line x1={cx} y1={cy} x2={x} y2={y} stroke="#299D91" strokeWidth={3} strokeLinecap="round" />
-      <circle cx={cx} cy={cy} r={4} fill="#299D91" />
+      <line x1={cx} y1={cy} x2={x} y2={y} stroke="var(--color-primary)" strokeWidth={3} strokeLinecap="round" />
+      <circle cx={cx} cy={cy} r={4} fill="var(--color-primary)" />
     </g>
   );
 }
@@ -77,7 +77,7 @@ function CardGoal() {
                   outerRadius="100%"
                 >
                   <GaugeReferenceArc />
-                  <GaugeValueArc style={{ fill: "#299D91" }} />
+                  <GaugeValueArc style={{ fill: "var(--color-primary)" }} />
                   <Needle />
                 </GaugeContainer>
                 <span className="text-xs text-gray-03">$20K</span>
